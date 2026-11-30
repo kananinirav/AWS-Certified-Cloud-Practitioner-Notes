@@ -44,7 +44,7 @@ If this guide has been helpful to you please share it with others and react to t
 - [Practice Exam - 21](./practice-exam-21.md)
 - [Practice Exam - 22](./practice-exam-22.md)
 - [Practice Exam - 23](./practice-exam-23.md)
-
+- [CloudCert Path – Free CLF-C02 Practice Questions](https://github.com/TBS0011/cloud-practitioner-free-practice-questions) – 30 free original practice questions with explanations, weighted by the official exam domains. Also playable online with an instant score, no sign-up: https://cloudcertpath.com/demo
 ## Buy AWS Cloud Practitioner Study Notes And Practice Exams PDF
 
 ![Ebook_Cover](../images/Ebook_Cover.png)
